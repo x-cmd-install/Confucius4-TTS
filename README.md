@@ -31,7 +31,7 @@ Total: **276,249** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 875 · **Forks**: 94 · **Open issues**: 16 · **Contributors**: 5
+- **Stars**: 874 · **Forks**: 94 · **Open issues**: 16 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -41,12 +41,12 @@ Total: **276,249** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 1 | 2 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 1 | 4 |
-| last180d | 2026-06-24 | 0 | 5 | 0 | 0 | 6 | 21 |
-| 360d | 2025-12-26 | 0 | 6 | 0 | 4 | 12 | 35 |
-| last720d | 2024-12-31 | 0 | 6 | 0 | 4 | 12 | 41 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 1 | 2 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 1 | 4 |
+| last180d | 2026-06-25 | 0 | 5 | 0 | 0 | 5 | 21 |
+| 360d | 2025-12-27 | 0 | 6 | 0 | 4 | 12 | 35 |
+| last720d | 2025-01-01 | 0 | 6 | 0 | 4 | 12 | 41 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for Confucius4-TTS lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:49:37Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:08:43Z._
